@@ -1,13 +1,13 @@
 Add your site to the bottom of this list, highlighting any features that may serve as examples for others.
 
-## litten blog
- - Site: http://litten.me/
- - Source code: https://github.com/litten/litten.github.com
+## zhousiwei blog
+ - Site: https://zhousiwei.gitee.io
+ - Source code: https://gitee.com/zhousiwei/zhousiwei
  - Features:
-   - Theme: https://github.com/litten/hexo-theme-yilia
+   - Theme: https://github.com/JoeyBling/hexo-theme-yilia-plus
 
-## Canux blog
- - Site: http://canuxcheng.com/
- - Source code: https://github.com/crazy-canux/blog_hexo
+## JoeyBling blog
+ - Site: https://joeybling.github.io
+ - Source code: https://github.com/JoeyBling/JoeyBling.github.io
  - Features:
-   - Theme: https://github.com/crazy-canux/hexo-theme-canux
+   - Theme: https://github.com/JoeyBling/hexo-theme-yilia-plus
