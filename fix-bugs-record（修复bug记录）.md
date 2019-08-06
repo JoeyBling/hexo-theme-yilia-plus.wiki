@@ -1,1 +1,1 @@
-- **[Fix closing "html" tag appears twice.](https://github.com/hexojs/hexo/issues/3652)**
+- **[Fix closing "html" tag appears twice.](https://github.com/hexojs/hexo/issues/3652)** ➡️ https://github.com/hexojs/hexo-theme-landscape/pull/123
