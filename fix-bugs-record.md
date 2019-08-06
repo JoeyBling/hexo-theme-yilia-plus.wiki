@@ -1,0 +1,1 @@
+- **[Fix closing "html" tag appears twice.](https://github.com/hexojs/hexo/issues/3652)**
