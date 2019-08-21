@@ -1,3 +1,3 @@
 - **[Fix closing "html" tag appears twice.](https://github.com/hexojs/hexo/issues/3652)** ➡️ https://github.com/hexojs/hexo-theme-landscape/pull/123
 - **[解决代码行数显示错乱问题](https://github.com/litten/hexo-theme-yilia/issues/663)**
-- **[解决有序列表和无序列表嵌套使用的问题](https://github.com/JoeyBling/hexo-theme-yilia-plus/issues/13)**
+- **[解决有序列表和无序列表嵌套使用的问题](https://github.com/JoeyBling/hexo-theme-yilia-plus/issues/13)** ➡️ https://github.com/litten/hexo-theme-yilia/issues/621
