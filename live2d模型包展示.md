@@ -1,13 +1,12 @@
 # **live2d模型包截图预览**
 
-## 介绍
-- 功能还很少，欢迎各位给我提意见和建议~
-- 项目地址：[https://github.com/JoeyBling/live2d-widget.js](https://github.com/JoeyBling/live2d-widget.js)
-
-## 线上预览
+## 其他页面预览
 
 > **预览 ➡️ [https://zhousiwei.gitee.io/live2d-widget.js/examples/index.html](https://zhousiwei.gitee.io/live2d-widget.js/examples/index.html)**
 
+## 介绍
+- 功能还很少，欢迎各位给我提意见和建议~
+- 项目地址：[https://github.com/JoeyBling/live2d-widget.js](https://github.com/JoeyBling/live2d-widget.js)
 
 > ```hibiki```
 
