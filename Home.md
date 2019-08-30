@@ -8,4 +8,4 @@ Welcome to the hexo-theme-yilia-plus wiki!
 
 #### [畅言、Disqus、Gitment、码云评论配置](畅言、Disqus、Gitment、码云评论配置)
 
-#### [fix bugs record（修复bug记录）](fix bugs record（修复bug记录）)
+#### [fix bugs record（修复bug记录）](fix-bugs-record（修复bug记录）)
