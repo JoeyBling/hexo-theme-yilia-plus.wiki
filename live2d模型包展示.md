@@ -7,100 +7,100 @@
 
 > ```hibiki```
 
-![](https://raw.githubusercontent.com/JoeyBling/live2d-widget.js/master/examples/images/hibiki.gif)
+![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/hibiki.gif)
 ---
 
 > ```epsilon2_1```
 
-![](https://raw.githubusercontent.com/JoeyBling/live2d-widget.js/master/examples/images/Epsilon2.1.gif)
+![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/Epsilon2.1.gif)
 ---
 
 > ```gf```
 
-![](https://raw.githubusercontent.com/JoeyBling/live2d-widget.js/master/examples/images/Gantzert_Felixander.gif)
+![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/Gantzert_Felixander.gif)
 ---
 
 > ```haru/01```
 
-![](https://raw.githubusercontent.com/JoeyBling/live2d-widget.js/master/examples/images/haru.gif)
+![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/haru.gif)
 ---
 
 > ```haru/02```
 
-![](https://raw.githubusercontent.com/JoeyBling/live2d-widget.js/master/examples/images/haru.gif)
+![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/haru.gif)
 ---
 
 > ```miku```
 
-![](https://raw.githubusercontent.com/JoeyBling/live2d-widget.js/master/examples/images/miku.gif)
+![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/miku.gif)
 ---
 
 > ```ni-j```
 
-![](https://raw.githubusercontent.com/JoeyBling/live2d-widget.js/master/examples/images/ni-j.gif)
+![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/ni-j.gif)
 ---
 
 > ```nico```
 
-![](https://raw.githubusercontent.com/JoeyBling/live2d-widget.js/master/examples/images/nico.gif)
+![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/nico.gif)
 ---
 
 > ```nietzsche```
 
-![](https://raw.githubusercontent.com/JoeyBling/live2d-widget.js/master/examples/images/nietzche.gif)
+![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/nietzche.gif)
 ---
 
 > ```nipsilon```
 
-![](https://raw.githubusercontent.com/JoeyBling/live2d-widget.js/master/examples/images/nipsilon.gif)
+![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/nipsilon.gif)
 ---
 
 > ```nito```
 
-![](https://raw.githubusercontent.com/JoeyBling/live2d-widget.js/master/examples/images/nito.gif)
+![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/nito.gif)
 ---
 
 > ```shizuku```
 
-![](https://raw.githubusercontent.com/JoeyBling/live2d-widget.js/master/examples/images/shizuku.gif)
+![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/shizuku.gif)
 ---
 
 > ```tsumiki```
 
-![](https://raw.githubusercontent.com/JoeyBling/live2d-widget.js/master/examples/images/tsumiki.gif)
+![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/tsumiki.gif)
 ---
 
 > ```wanko```
 
-![](https://raw.githubusercontent.com/JoeyBling/live2d-widget.js/master/examples/images/wanko.gif)
+![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/wanko.gif)
 ---
 
 > ```z16```
 
-![](https://raw.githubusercontent.com/JoeyBling/live2d-widget.js/master/examples/images/z16.gif)
+![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/z16.gif)
 ---
 
 > ```koharu```
 
-![](https://raw.githubusercontent.com/JoeyBling/live2d-widget.js/master/examples/images/koharu.gif)
+![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/koharu.gif)
 ---
 
 > ```haruto```
 
-![](https://raw.githubusercontent.com/JoeyBling/live2d-widget.js/master/examples/images/haruto.gif)
+![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/haruto.gif)
 ---
 
 > ```unitychan```
 
-![](https://raw.githubusercontent.com/JoeyBling/live2d-widget.js/master/examples/images/Unitychan.gif)
+![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/Unitychan.gif)
 ---
 
 > ```tororo```
 
-![](https://raw.githubusercontent.com/JoeyBling/live2d-widget.js/master/examples/images/tororo.gif)
+![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/tororo.gif)
 ---
 
 > ```hijiki```
 
-![](https://raw.githubusercontent.com/JoeyBling/live2d-widget.js/master/examples/images/hijiki.gif)
+![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/hijiki.gif)
 ---
