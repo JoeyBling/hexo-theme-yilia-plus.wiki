@@ -1,5 +1,7 @@
 Welcome to the hexo-theme-yilia-plus wiki!
 
+#### [fix bugs record（修复bug记录）](fix-bugs-record（修复bug记录）)
+
 #### [Hexo博客优化](Hexo博客优化)
 
 #### [Powered-by-hexo-theme-yilia-plus](Powered-by-hexo-theme-yilia-plus)
@@ -7,5 +9,3 @@ Welcome to the hexo-theme-yilia-plus wiki!
 #### [yilia-plus源码目录结构及构建须知](yilia-plus源码目录结构及构建须知)
 
 #### [畅言、Disqus、Gitment、码云评论配置](畅言、Disqus、Gitment、码云评论配置)
-
-#### [fix bugs record（修复bug记录）](fix-bugs-record（修复bug记录）)
