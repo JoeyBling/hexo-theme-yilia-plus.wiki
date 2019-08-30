@@ -4,6 +4,8 @@ Welcome to the hexo-theme-yilia-plus wiki!
 
 #### [Hexo博客优化](Hexo博客优化)
 
+#### [live2d模型包展示](live2d模型包展示)
+
 #### [Powered-by-hexo-theme-yilia-plus](Powered-by-hexo-theme-yilia-plus)
 
 #### [yilia-plus源码目录结构及构建须知](yilia-plus源码目录结构及构建须知)
