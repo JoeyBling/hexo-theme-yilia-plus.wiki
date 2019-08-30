@@ -15,6 +15,16 @@
 ![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/Epsilon2.1.gif)
 ---
 
+> ```chitose```
+
+![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/chitose.png)
+---
+
+> ```izumi```
+
+![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/izumi.png)
+---
+
 > ```gf```
 
 ![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/Gantzert_Felixander.gif)
@@ -27,7 +37,7 @@
 
 > ```haru/02```
 
-![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/haru.gif)
+![](https://gitee.com/zhousiwei/live2d-widget.js/raw/master/examples/images/haru_02.png)
 ---
 
 > ```miku```
