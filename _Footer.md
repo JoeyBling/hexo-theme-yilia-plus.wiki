@@ -4,7 +4,7 @@
 * Features:
   * Theme: https://github.com/JoeyBling/hexo-theme-yilia-plus
   * Live2D看板娘: https://github.com/JoeyBling/live2d-widget.js
-* Demo例子:
+* 集成评论Demo例子:
   * 集成 gitment 评论: [https://github.com/JoeyBling/yilia-plus-demo](https://github.com/JoeyBling/yilia-plus-demo)
   * [集成码云评论](https://gitee.com/zhousiwei/giteement): [https://gitee.com/zhousiwei/yilia-plus-demo](https://gitee.com/zhousiwei/yilia-plus-demo)
 
